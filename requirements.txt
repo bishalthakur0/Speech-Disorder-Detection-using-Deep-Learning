@@ -1,0 +1,8 @@
+librosa
+tensorflow
+torch
+transformers
+scikit-learn
+matplotlib
+seaborn
+streamlit
